@@ -1,0 +1,12 @@
+*.obj
+*.exe
+*.dll
+*.pdb
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.log
